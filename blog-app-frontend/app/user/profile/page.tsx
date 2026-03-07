@@ -42,7 +42,7 @@ export default function ProfilePage() {
 
         const loadProfile = async () => {
             try {
-                const res = await fetch("http://localhost:8080/api/post/me", {
+                const res = await fetch(`$${process.env.NEXT_PUBLIC_API_URL}/api/post/me`, {
                     credentials: "include",
                 });
 

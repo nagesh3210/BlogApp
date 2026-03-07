@@ -47,7 +47,7 @@ export default function FeedPage() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch("http://localhost:8080/api/post/v1/getallpost", {
+    fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/post/v1/getallpost`, {
       credentials: "include",
     })
       .then((res) => res.json())

@@ -4,7 +4,6 @@ import { useForm } from "react-hook-form";
 import Image from "next/image";
 import Link from "next/link";
 import { log } from "console";
-import loginServerAction from "@/ServerActions/loginServerAction";
 import { toast } from "sonner";
 import { useRouter } from "next/navigation";
 
@@ -21,7 +20,7 @@ export default function LoginPage()
   const router = useRouter();
 const onSubmit = async (data: LoginForm) => {
   try {
-    const res = await fetch("http://localhost:8080/api/auth/login", {
+    const res = await fetch("/api/auth/login", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       credentials: "include", // 🔥 MUST

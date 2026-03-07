@@ -38,7 +38,7 @@ export default function CreatePost() {
         setLoading(true);
 
         try {
-            const res = await fetch("http://localhost:8080/api/post/v1/create", {
+            const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/post/v1/create`, {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 credentials: "include",
