@@ -112,7 +112,7 @@ return (
     {/* RIGHT IMAGE */}
     <div className="hidden md:block w-1/2 relative">
       <Image
-        src="/teamwork-making-online-blog_53876-94868.jpg"
+        src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
         alt="Auth"
         fill
         className="object-cover"
