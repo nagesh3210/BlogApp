@@ -18,7 +18,7 @@ export default function SignupPage(): JSX.Element {
 
  const onSubmit: SubmitHandler<SignupForm> = async (data) => {
   try {
-    const res = await fetch("http://localhost:8080/api/auth/create", {
+    const res = await fetch("/api/auth/create", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
